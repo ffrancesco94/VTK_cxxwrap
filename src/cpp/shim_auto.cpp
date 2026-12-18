@@ -12,6 +12,7 @@
 #include <vtkObject.h>
 #include <vtkDataObject.h>
 #include <vtkDataSet.h>
+#include <vtkCartesianGrid.h>
 #include <vtkPointSet.h>
 #include <vtkPoints.h>
 #include <vtkUnstructuredGrid.h>
@@ -30,6 +31,11 @@
 #include <vtkDataSetAttributes.h>
 #include <vtkPointData.h>
 #include <vtkCellData.h>
+#include <vtkMatrix3x3.h>
+#include <vtkAbstractCellArray.h>
+#include <vtkCellArray.h>
+#include <vtkIdTypeArray.h>
+#include <vtkUnsignedCharArray.h>
 #include <vtkAlgorithm.h>
 #include <vtkDataObjectAlgorithm.h>
 #include <vtkUnstructuredGridAlgorithm.h>
@@ -43,6 +49,8 @@
 #include <vtkCellDataToPointData.h>
 #include <vtkPointDataToCellData.h>
 #include <vtkDataSetSurfaceFilter.h>
+#include <vtkTriangleFilter.h>
+#include <vtkCleanPolyData.h>
 #include <vtkPassInputTypeAlgorithm.h>
 #include <vtkArrayCalculator.h>
 #include <vtkGradientFilter.h>
@@ -70,6 +78,7 @@
 #include <vtkXMLRectilinearGridWriter.h>
 #include <vtkXMLStructuredGridReader.h>
 #include <vtkXMLStructuredGridWriter.h>
+#include <vtkCompositeDataSet.h>
 #include <vtkMultiBlockDataSet.h>
 #include <vtkXMLMultiBlockDataReader.h>
 #include <vtkXMLMultiBlockDataWriter.h>
@@ -113,6 +122,10 @@ void register_auto_shim_methods(jlcxx::Module& mod)
   mod.method("DataSetAttributes_new", []() { return vtkSmartPointer<vtkDataSetAttributes>::New(); });
   mod.method("PointData_new", []() { return vtkSmartPointer<vtkPointData>::New(); });
   mod.method("CellData_new", []() { return vtkSmartPointer<vtkCellData>::New(); });
+  mod.method("Matrix3x3_new", []() { return vtkSmartPointer<vtkMatrix3x3>::New(); });
+  mod.method("CellArray_new", []() { return vtkSmartPointer<vtkCellArray>::New(); });
+  mod.method("IdTypeArray_new", []() { return vtkSmartPointer<vtkIdTypeArray>::New(); });
+  mod.method("UnsignedCharArray_new", []() { return vtkSmartPointer<vtkUnsignedCharArray>::New(); });
   mod.method("Algorithm_new", []() { return vtkSmartPointer<vtkAlgorithm>::New(); });
   mod.method("GetProgressText", [](vtkAlgorithm* o) { const char* s = o->GetProgressText(); return s == nullptr ? std::string() : std::string(s); });
   mod.method("DataObjectAlgorithm_new", []() { return vtkSmartPointer<vtkDataObjectAlgorithm>::New(); });
@@ -120,6 +133,8 @@ void register_auto_shim_methods(jlcxx::Module& mod)
   mod.method("DataSetAlgorithm_new", []() { return vtkSmartPointer<vtkDataSetAlgorithm>::New(); });
   mod.method("SetOriginalCellIdsName", [](vtkDataSetSurfaceFilter* o, const std::string& v) { o->SetOriginalCellIdsName(v.c_str()); });
   mod.method("SetOriginalPointIdsName", [](vtkDataSetSurfaceFilter* o, const std::string& v) { o->SetOriginalPointIdsName(v.c_str()); });
+  mod.method("TriangleFilter_new", []() { return vtkSmartPointer<vtkTriangleFilter>::New(); });
+  mod.method("CleanPolyData_new", []() { return vtkSmartPointer<vtkCleanPolyData>::New(); });
   mod.method("PassInputTypeAlgorithm_new", []() { return vtkSmartPointer<vtkPassInputTypeAlgorithm>::New(); });
   mod.method("ArrayCalculator_new", []() { return vtkSmartPointer<vtkArrayCalculator>::New(); });
   mod.method("SetFunction", [](vtkArrayCalculator* o, const std::string& v) { o->SetFunction(v.c_str()); });
@@ -156,7 +171,6 @@ void register_auto_shim_methods(jlcxx::Module& mod)
   mod.method("XMLRectilinearGridWriter_new", []() { return vtkSmartPointer<vtkXMLRectilinearGridWriter>::New(); });
   mod.method("XMLStructuredGridReader_new", []() { return vtkSmartPointer<vtkXMLStructuredGridReader>::New(); });
   mod.method("XMLStructuredGridWriter_new", []() { return vtkSmartPointer<vtkXMLStructuredGridWriter>::New(); });
-  mod.method("GenericEnSightReader_new", []() { return vtkSmartPointer<vtkGenericEnSightReader>::New(); });
   mod.method("GetCaseFileName", [](vtkGenericEnSightReader* o) { const char* s = o->GetCaseFileName(); return s == nullptr ? std::string() : std::string(s); });
   mod.method("SetFilePath", [](vtkGenericEnSightReader* o, const std::string& v) { o->SetFilePath(v.c_str()); });
   mod.method("GetFilePath", [](vtkGenericEnSightReader* o) { const char* s = o->GetFilePath(); return s == nullptr ? std::string() : std::string(s); });

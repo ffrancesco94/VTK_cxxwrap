@@ -3,56 +3,64 @@ module VTKGen
 export AbortExecuteOff, AbortExecuteOn, AbortOutputOff, AbortOutputOn, AddArray, AddCellDataArray, AddCellReference
 export AddCoordinateScalarVariable, AddCoordinateVectorVariable, AddCustomTerminationCallback, AddInputConnection, AddInputData, AddInputDataObject
 export AddObserver, AddPointDataArray, AddReferenceToCell, AddScalarArrayName, AddScalarVariable, AddSelector, AddSourceConnection
-export AddVectorArrayName, AddVectorVariable, AllScalarsOff, AllScalarsOn, Allocate, AllocateArrays, AllocateCellGhostArray, AllocateCopy
-export AllocateEstimate, AllocateExact, AllocatePointGhostArray, AllocateProportional, AllocateScalars, AllowInterpolationOff
-export AllowInterpolationOn, Begin, BeginIndex, Between, BlankCell, BlankPoint, BuildCellLocator, BuildCells, BuildLinks, BuildLocator
-export BuildPointLocator, CacheConnectivityOff, CacheConnectivityOn, CacheMeshOff, CacheMeshOn, CalculateVorticity, CanReadFile
+export AddVectorArrayName, AddVectorVariable, Adjoint, AllScalarsOff, AllScalarsOn, Allocate, AllocateArrays, AllocateCellGhostArray
+export AllocateCopy, AllocateEstimate, AllocateExact, AllocatePointGhostArray, AllocateProportional, AllocateScalars
+export AllowInterpolationOff, AllowInterpolationOn, Append, AppendLegacyFormat, Begin, BeginIndex, Between, BlankCell, BlankPoint
+export BuildCellLocator, BuildCells, BuildLinks, BuildLocator, BuildPointLocator, CacheConnectivityOff, CacheConnectivityOn
+export CacheMeshOff, CacheMeshOn, CalculateVorticity, CanConvertTo32BitStorage, CanConvertTo64BitStorage, CanConvertToDefaultStorage
+export CanConvertToFixedSize32BitStorage, CanConvertToFixedSize64BitStorage, CanConvertToFixedSizeDefaultStorage, CanConvertToStorageType, CanReadFile
 export CategoricalDataOff, CategoricalDataOn, CheckAbort, CheckAttributes, ClearCellDataArrays, ClearLookup, ClearPointDataArrays
-export ClearSelectors, CloseVTKFile, ComputeBounds, ComputeCellId, ComputeCellsBounds, ComputeDivergenceOff, ComputeDivergenceOn
-export ComputeGradientOff, ComputeGradientOn, ComputeGradientsOff, ComputeGradientsOn, ComputeInternalExtent, ComputeNormalsOff
-export ComputeNormalsOn, ComputePipelineMTime, ComputePointId, ComputeQCriterionOff, ComputeQCriterionOn, ComputeScalarsOff
-export ComputeScalarsOn, ComputeStructuredCoordinates, ComputeToleranceOff, ComputeToleranceOn, ComputeVorticityOff, ComputeVorticityOn
-export ConvertIntervals, ConvertTotalInputToPortConnection, CoordinateResultsOff, CoordinateResultsOn, CopyAllOff, CopyAllOn
-export CopyAllocate, CopyAndCastFrom, CopyAttributes, CopyCells, CopyComponent, CopyComponentNames, CopyData, CopyFieldOff
-export CopyFieldOn, CopyGlobalIdsOff, CopyGlobalIdsOn, CopyHigherOrderDegreesOff, CopyHigherOrderDegreesOn, CopyInformation
-export CopyInformationFromPipeline, CopyInformationToPipeline, CopyNormalsOff, CopyNormalsOn, CopyOutputInformation, CopyPedigreeIdsOff
-export CopyPedigreeIdsOn, CopyProcessIdsOff, CopyProcessIdsOn, CopyRationalWeightsOff, CopyRationalWeightsOn, CopyScalarsOff
-export CopyScalarsOn, CopyStructure, CopyStructuredData, CopyTCoordsOff, CopyTCoordsOn, CopyTangentsOff, CopyTangentsOn
-export CopyTensorsOff, CopyTensorsOn, CopyTuple, CopyTuples, CopyVectorsOff, CopyVectorsOn, CreateDefaultLocator
+export ClearSelectors, CloseVTKFile, CompositeShallowCopy, ComputeBounds, ComputeCellId, ComputeCellsBounds, ComputeDivergenceOff
+export ComputeDivergenceOn, ComputeGradientOff, ComputeGradientOn, ComputeGradientsOff, ComputeGradientsOn, ComputeInternalExtent
+export ComputeNormalsOff, ComputeNormalsOn, ComputePipelineMTime, ComputePointId, ComputeQCriterionOff, ComputeQCriterionOn
+export ComputeScalarsOff, ComputeScalarsOn, ComputeStructuredCoordinates, ComputeToleranceOff, ComputeToleranceOn, ComputeVorticityOff
+export ComputeVorticityOn, ConvertIntervals, ConvertLinesToPointsOff, ConvertLinesToPointsOn, ConvertPolysToLinesOff
+export ConvertPolysToLinesOn, ConvertStripsToPolysOff, ConvertStripsToPolysOn, ConvertTo32BitStorage, ConvertTo64BitStorage
+export ConvertToDefaultStorage, ConvertToFixedSize32BitStorage, ConvertToFixedSize64BitStorage, ConvertToFixedSizeDefaultStorage
+export ConvertToSmallestStorage, ConvertToStorageType, ConvertTotalInputToPortConnection, CoordinateResultsOff, CoordinateResultsOn, CopyAllOff
+export CopyAllOn, CopyAllocate, CopyAndCastFrom, CopyAttributes, CopyCells, CopyComponent, CopyComponentNames, CopyData
+export CopyFieldOff, CopyFieldOn, CopyGlobalIdsOff, CopyGlobalIdsOn, CopyHigherOrderDegreesOff, CopyHigherOrderDegreesOn
+export CopyInformation, CopyInformationFromPipeline, CopyInformationToPipeline, CopyNormalsOff, CopyNormalsOn, CopyOutputInformation
+export CopyPedigreeIdsOff, CopyPedigreeIdsOn, CopyProcessIdsOff, CopyProcessIdsOn, CopyRationalWeightsOff, CopyRationalWeightsOn
+export CopyScalarsOff, CopyScalarsOn, CopyStructure, CopyStructuredData, CopyTCoordsOff, CopyTCoordsOn, CopyTangentsOff
+export CopyTangentsOn, CopyTensorsOff, CopyTensorsOn, CopyTuple, CopyTuples, CopyVectorsOff, CopyVectorsOn, CreateDefaultLocator
 export CreateDefaultLookupTable, CreateEachSolutionAsBlockOff, CreateEachSolutionAsBlockOn, Crop, DataChanged, DataHasBeenGenerated
 export DataSetExecute, DebugOff, DebugOn, DeepCopy, DelegationOff, DelegationOn, Delete, DeleteCell, DeleteCells, DeleteId
-export DeleteLinks, DeletePoint, DetachFieldData, DetermineEnSightVersion, DisableAllBases, DisableAllCellArrays
+export DeleteLinks, DeletePoint, DetachFieldData, Determinant, DetermineEnSightVersion, DisableAllBases, DisableAllCellArrays
 export DisableAllFaceArrays, DisableAllFamilies, DisableAllPointArrays, DistanceToPlane, DistributeBlocksOff, DistributeBlocksOn
 export DoublePrecisionMeshOff, DoublePrecisionMeshOn, EditableOff, EditableOn, EnableAllBases, EnableAllCellArrays, EnableAllFaceArrays
 export EnableAllFamilies, EnableAllPointArrays, EnableParticleWritingOff, EnableParticleWritingOn, EncodeAppendedDataOff
-export EncodeAppendedDataOn, End, EnsightReaderCellIdMode, EvaluateFunction, EvaluateGradient, ExportToVoidPointer, FastDelete, FastModeOff
-export FastModeOn, FasterApproximationOff, FasterApproximationOn, Fill, FillComponent, FindAndGetCell, FindCell, FindIdLocation
-export FindPoint, FlipFaceNormalsOff, FlipFaceNormalsOn, ForceSerialExecutionOff, ForceSerialExecutionOn, FunctionGradient
-export FunctionValue, GeneralizedProjectPoint, GenerateClipPointTypesOff, GenerateClipPointTypesOn, GenerateClipScalarsOff
-export GenerateClipScalarsOn, GenerateClippedOutputOff, GenerateClippedOutputOn, GenerateCutScalarsOff, GenerateCutScalarsOn
-export GenerateGhostArray, GenerateNormals, GenerateTrianglesOff, GenerateTrianglesOn, GenerateValues, GetAbortExecute, GetAbortOutput
-export GetAbstractArray, GetAbstractAttribute, GetActualMemorySize, GetAllScalars, GetAllowInterpolation, GetApplyTetrahedralize
-export GetArray, GetArrayComponent, GetArrayContainingComponent, GetArrayIncrements, GetArrayName, GetArrayPointer
-export GetArrayPointerForExtent, GetArrayType, GetArrayTypeAsString, GetAssemblyTag, GetAttribute, GetAttributeIndices, GetAttributeType
-export GetAttributeTypeAsString, GetAttributeTypeForArray, GetAttributes, GetAttributesAsFieldData, GetAxisAligned, GetAxisUpdateExtent
-export GetBaseArrayName, GetBaseArrayStatus, GetBatchSize, GetBatchSizeMaxValue, GetBatchSizeMinValue, GetBlock, GetBlockSize, GetBounds
-export GetByteOrder, GetByteOrderAsString, GetCacheConnectivity, GetCacheMesh, GetCapacity, GetCategoricalData, GetCell
-export GetCellArrayName, GetCellArrayStatus, GetCellBounds, GetCellDims, GetCellEdgeNeighbors, GetCellGhostArray
-export GetCellIdRelativeToCellArray, GetCellLocationsArray, GetCellLocator, GetCellLocatorPrototype, GetCellNeighbors, GetCellNumberOfFaces
+export EncodeAppendedDataOn, End, EnsightReaderCellIdMode, EstimateSize, EvaluateFunction, EvaluateGradient, ExportLegacyFormat
+export ExportToVoidPointer, FastDelete, FastModeOff, FastModeOn, FasterApproximationOff, FasterApproximationOn, Fill, FillComponent
+export FindAndGetCell, FindCell, FindIdLocation, FindPoint, FlipFaceNormalsOff, FlipFaceNormalsOn, ForceSerialExecutionOff
+export ForceSerialExecutionOn, FunctionGradient, FunctionValue, GeneralizedProjectPoint, GenerateClipPointTypesOff, GenerateClipPointTypesOn
+export GenerateClipScalarsOff, GenerateClipScalarsOn, GenerateClippedOutputOff, GenerateClippedOutputOn, GenerateCutScalarsOff
+export GenerateCutScalarsOn, GenerateGhostArray, GenerateNormals, GenerateTrianglesOff, GenerateTrianglesOn, GenerateValues, GetAbortExecute
+export GetAbortOutput, GetAbsoluteTolerance, GetAbsoluteToleranceMaxValue, GetAbsoluteToleranceMinValue, GetAbstractArray
+export GetAbstractAttribute, GetActualMemorySize, GetAllScalars, GetAllowInterpolation, GetApplyTetrahedralize, GetArray, GetArrayComponent
+export GetArrayContainingComponent, GetArrayIncrements, GetArrayName, GetArrayPointer, GetArrayPointerForExtent, GetArrayType, GetArrayTypeAsString
+export GetAssemblyTag, GetAttribute, GetAttributeIndices, GetAttributeType, GetAttributeTypeAsString, GetAttributeTypeForArray
+export GetAttributes, GetAttributesAsFieldData, GetAxisAligned, GetAxisUpdateExtent, GetBaseArrayName, GetBaseArrayStatus
+export GetBatchSize, GetBatchSizeMaxValue, GetBatchSizeMinValue, GetBlock, GetBlockSize, GetBounds, GetByteOrder
+export GetByteOrderAsString, GetCacheConnectivity, GetCacheMesh, GetCapacity, GetCategoricalData, GetCell, GetCellArrayName
+export GetCellArrayStatus, GetCellAtId, GetCellBounds, GetCellDims, GetCellEdgeNeighbors, GetCellGhostArray, GetCellIdRelativeToCellArray
+export GetCellLocationsArray, GetCellLocator, GetCellLocatorPrototype, GetCellNeighbors, GetCellNumberOfFaces, GetCellPointAtId
 export GetCellPoints, GetCellSize, GetCellType, GetCellTypes, GetCellTypesArray, GetCells, GetCellsBounds, GetCenter, GetClipFunction
 export GetClippedOutput, GetColumnArrayName, GetColumnArrayStatus, GetCommand, GetComplexDescription, GetComplexVariableType
 export GetComponentMode, GetComponentModeAsString, GetComponentModeMaxValue, GetComponentModeMinValue, GetComponentName
 export GetCompressionLevel, GetComputeDivergence, GetComputeGradient, GetComputeGradients, GetComputeNormals, GetComputeQCriterion
-export GetComputeScalars, GetComputeTolerance, GetComputeVorticity, GetContainerAlgorithm, GetContinuousIncrements, GetContourValues
-export GetContributingCellOption, GetContributingCellOptionMaxValue, GetContributingCellOptionMinValue, GetCoordinateResults
-export GetCoordinateScalarVariableName, GetCoordinateScalarVariableNames, GetCoordinateVectorVariableName, GetCoordinateVectorVariableNames
-export GetCopyAttribute, GetCopyGlobalIds, GetCopyHigherOrderDegrees, GetCopyNormals, GetCopyPedigreeIds, GetCopyProcessIds
-export GetCopyRationalWeights, GetCopyScalars, GetCopyTCoords, GetCopyTangents, GetCopyTensors, GetCopyVectors, GetCreateEachSolutionAsBlock
-export GetCurrentIndex, GetCutFunction, GetData, GetDataDescription, GetDataDimension, GetDataLocation, GetDataLocationMaxValue
-export GetDataLocationMinValue, GetDataMode, GetDataObjectType, GetDataReleased, GetDataSetOutput, GetDataSize, GetDataType
-export GetDataTypeAsString, GetDataTypeMax, GetDataTypeMin, GetDataTypeRange, GetDataTypeSize, GetDebug, GetDefaultFileExtension
-export GetDelegation, GetDescription, GetDeviceVoidPointer, GetDimensions, GetDistinctCellTypes, GetDistinctCellTypesArray
-export GetDistributeBlocks, GetDoublePrecisionMesh, GetEditable, GetElementComponentSize, GetEnSightVersion, GetEnableParticleWriting
+export GetComputeScalars, GetComputeTolerance, GetComputeVorticity, GetConnectivityAOSArray32, GetConnectivityAOSArray64
+export GetConnectivityArray, GetConnectivityArray32, GetConnectivityArray64, GetContainerAlgorithm, GetContinuousIncrements
+export GetContourValues, GetContributingCellOption, GetContributingCellOptionMaxValue, GetContributingCellOptionMinValue
+export GetConvertLinesToPoints, GetConvertPolysToLines, GetConvertStripsToPolys, GetCoordinateResults, GetCoordinateScalarVariableName
+export GetCoordinateScalarVariableNames, GetCoordinateVectorVariableName, GetCoordinateVectorVariableNames, GetCopyAttribute, GetCopyGlobalIds
+export GetCopyHigherOrderDegrees, GetCopyNormals, GetCopyPedigreeIds, GetCopyProcessIds, GetCopyRationalWeights, GetCopyScalars, GetCopyTCoords
+export GetCopyTangents, GetCopyTensors, GetCopyVectors, GetCreateEachSolutionAsBlock, GetCurrentIndex, GetCutFunction, GetData
+export GetDataDescription, GetDataDimension, GetDataLocation, GetDataLocationMaxValue, GetDataLocationMinValue, GetDataMode
+export GetDataObjectType, GetDataReleased, GetDataSet, GetDataSetOutput, GetDataSize, GetDataType, GetDataTypeAsString, GetDataTypeMax
+export GetDataTypeMin, GetDataTypeRange, GetDataTypeSize, GetDebug, GetDefaultFileExtension, GetDelegation, GetDescription
+export GetDeviceVoidPointer, GetDimensions, GetDirectionMatrix, GetDistinctCellTypes, GetDistinctCellTypesArray, GetDistributeBlocks
+export GetDoublePrecisionMesh, GetEditable, GetElement, GetElementComponentSize, GetEnSightVersion, GetEnableParticleWriting
 export GetEncodeAppendedData, GetErrorCode, GetExecutive, GetExtent, GetExtentType, GetFaceArrayName, GetFaceArrayStatus, GetFaceStream
 export GetFamilyArrayName, GetFamilyArrayStatus, GetFastMode, GetFasterApproximation, GetField, GetFieldData, GetFileMajorVersion
 export GetFileMinorVersion, GetFileName, GetFileType, GetFileTypeMaxValue, GetFileTypeMinValue, GetFileVersion, GetFiniteRange
@@ -61,32 +69,35 @@ export GetGenerateClipScalars, GetGenerateClippedOutput, GetGenerateCutScalars, 
 export GetGhostsToSkip, GetGlobalIds, GetHeaderType, GetHigherOrderDegrees, GetId, GetIdType, GetIdsOfCellsOfType
 export GetIgnoreFlowSolutionPointers, GetIgnoreMissingArrays, GetIgnorePipelineTime, GetImageDataOutput, GetIncrements, GetInformation
 export GetInitialIntegrationStep, GetInput, GetInputAlgorithm, GetInputArrayInformation, GetInputConnection, GetInputDataObject
-export GetInputExecutive, GetInputInformation, GetInputPortInformation, GetInputStringLength, GetInsideOut, GetIntegerTuple
-export GetIntegrationDirection, GetIntegrationDirectionMaxValue, GetIntegrationDirectionMinValue, GetIntegrationStepUnit, GetIntegrator
-export GetIntegratorType, GetInvert, GetIsInMemkind, GetLength, GetLength2, GetLines, GetLinks, GetListSize, GetLoadBndPatch, GetLoadMesh
-export GetLoadSurfacePatch, GetLocator, GetLowerThreshold, GetMTime, GetMatchBoundariesIgnoringCellOrder, GetMaxCellSize
-export GetMaxDiscreteValues, GetMaxId, GetMaxNorm, GetMaxSpatialDimension, GetMaximumError, GetMaximumIntegrationStep
-export GetMaximumNumberOfSteps, GetMaximumPropagation, GetMaximumTimeValue, GetMemorySpace, GetMergeTolerance, GetMergeToleranceMaxValue
-export GetMergeToleranceMinValue, GetMeshMTime, GetMeshOverTime, GetMeshOverTimeMaxValue, GetMeshOverTimeMinValue, GetMetaData
-export GetMinSpatialDimension, GetMinimumIntegrationStep, GetMinimumTimeValue, GetNonlinearSubdivisionLevel, GetNormal, GetNormals
-export GetNumberOfBaseArrays, GetNumberOfCellArrays, GetNumberOfCells, GetNumberOfColumnArrays, GetNumberOfComplexScalarsPerElement
-export GetNumberOfComplexScalarsPerNode, GetNumberOfComplexVariables, GetNumberOfComplexVectorsPerElement, GetNumberOfComplexVectorsPerNode
-export GetNumberOfComponents, GetNumberOfComponentsMaxValue, GetNumberOfComponentsMinValue, GetNumberOfContours
-export GetNumberOfCoordinateScalarVariables, GetNumberOfCoordinateVectorVariables, GetNumberOfElements, GetNumberOfFaceArrays, GetNumberOfFamilyArrays
-export GetNumberOfGenerationsFromBase, GetNumberOfIds, GetNumberOfInputArraySpecifications, GetNumberOfInputConnections, GetNumberOfInputPorts
-export GetNumberOfLines, GetNumberOfOutputPorts, GetNumberOfPieces, GetNumberOfPointArrays, GetNumberOfPoints, GetNumberOfPolys
-export GetNumberOfRefinementRatios, GetNumberOfScalarArrays, GetNumberOfScalarsPerElement, GetNumberOfScalarsPerMeasuredNode
-export GetNumberOfScalarsPerNode, GetNumberOfSelectors, GetNumberOfStrips, GetNumberOfTensorsAsymPerElement, GetNumberOfTensorsAsymPerNode
-export GetNumberOfTensorsSymmPerElement, GetNumberOfTensorsSymmPerNode, GetNumberOfTimeDataArrays, GetNumberOfTimeSteps, GetNumberOfTuples
-export GetNumberOfValues, GetNumberOfVariables, GetNumberOfVectorArrays, GetNumberOfVectorsPerElement, GetNumberOfVectorsPerMeasuredNode
-export GetNumberOfVectorsPerNode, GetNumberOfVerts, GetObjectDescription, GetObjectName, GetOffset, GetOrigin, GetOriginalCellIdsName
-export GetOriginalPointIdsName, GetOutput, GetOutputAsDataSet, GetOutputDataObject, GetOutputInformation, GetOutputPointsPrecision
-export GetOutputPointsPrecisionMaxValue, GetOutputPointsPrecisionMinValue, GetOutputPort, GetOutputPortInformation, GetOutputString
-export GetOutputStringLength, GetParserErrorObserver, GetParticleCoordinatesByIndex, GetPassCellArrays, GetPassCellData, GetPassFieldArrays
-export GetPassPointArrays, GetPassPointData, GetPassThroughCellIds, GetPassThroughPointIds, GetPedigreeIds, GetPiece, GetPieceInvariant
-export GetPoint, GetPoint1, GetPoint2, GetPointArrayName, GetPointArrayStatus, GetPointCells, GetPointGhostArray
-export GetPointGradient, GetPointLocator, GetPointer, GetPoints, GetPolyDataInput, GetPolyDataOutput, GetPolyhedronFaceLocations
-export GetPolyhedronFaces, GetPolys, GetPrecision, GetPrecisionMaxValue, GetPrecisionMinValue, GetProcessAllArrays, GetProcessIds
+export GetInputExecutive, GetInputInformation, GetInputPortInformation, GetInputStringLength, GetInsertLocation, GetInsideOut
+export GetIntegerTuple, GetIntegrationDirection, GetIntegrationDirectionMaxValue, GetIntegrationDirectionMinValue
+export GetIntegrationStepUnit, GetIntegrator, GetIntegratorType, GetInvert, GetIsInMemkind, GetLength, GetLength2, GetLines, GetLinks
+export GetListSize, GetLoadBndPatch, GetLoadMesh, GetLoadSurfacePatch, GetLocator, GetLowerThreshold, GetMTime
+export GetMatchBoundariesIgnoringCellOrder, GetMaxCellSize, GetMaxDiscreteValues, GetMaxId, GetMaxNorm, GetMaxSpatialDimension, GetMaximumError
+export GetMaximumIntegrationStep, GetMaximumNumberOfSteps, GetMaximumPropagation, GetMaximumTimeValue, GetMemorySpace, GetMergeTolerance
+export GetMergeToleranceMaxValue, GetMergeToleranceMinValue, GetMeshMTime, GetMeshOverTime, GetMeshOverTimeMaxValue, GetMeshOverTimeMinValue
+export GetMetaData, GetMinSpatialDimension, GetMinimumIntegrationStep, GetMinimumTimeValue, GetNextCell
+export GetNonlinearSubdivisionLevel, GetNormal, GetNormals, GetNumberOfBaseArrays, GetNumberOfCellArrays, GetNumberOfCells, GetNumberOfColumnArrays
+export GetNumberOfComplexScalarsPerElement, GetNumberOfComplexScalarsPerNode, GetNumberOfComplexVariables, GetNumberOfComplexVectorsPerElement
+export GetNumberOfComplexVectorsPerNode, GetNumberOfComponents, GetNumberOfComponentsMaxValue, GetNumberOfComponentsMinValue
+export GetNumberOfConnectivityEntries, GetNumberOfConnectivityIds, GetNumberOfContours, GetNumberOfCoordinateScalarVariables
+export GetNumberOfCoordinateVectorVariables, GetNumberOfElements, GetNumberOfFaceArrays, GetNumberOfFamilyArrays, GetNumberOfGenerationsFromBase
+export GetNumberOfIds, GetNumberOfInputArraySpecifications, GetNumberOfInputConnections, GetNumberOfInputPorts, GetNumberOfLines
+export GetNumberOfOffsets, GetNumberOfOutputPorts, GetNumberOfPieces, GetNumberOfPointArrays, GetNumberOfPoints, GetNumberOfPolys
+export GetNumberOfRefinementRatios, GetNumberOfScalarArrays, GetNumberOfScalarComponents, GetNumberOfScalarsPerElement
+export GetNumberOfScalarsPerMeasuredNode, GetNumberOfScalarsPerNode, GetNumberOfSelectors, GetNumberOfStrips, GetNumberOfTensorsAsymPerElement
+export GetNumberOfTensorsAsymPerNode, GetNumberOfTensorsSymmPerElement, GetNumberOfTensorsSymmPerNode, GetNumberOfTimeDataArrays
+export GetNumberOfTimeSteps, GetNumberOfTuples, GetNumberOfValues, GetNumberOfVariables, GetNumberOfVectorArrays
+export GetNumberOfVectorsPerElement, GetNumberOfVectorsPerMeasuredNode, GetNumberOfVectorsPerNode, GetNumberOfVerts, GetObjectDescription
+export GetObjectName, GetOffset, GetOffsetsAOSArray32, GetOffsetsAOSArray64, GetOffsetsAffineArray32, GetOffsetsAffineArray64
+export GetOffsetsArray, GetOffsetsArray32, GetOffsetsArray64, GetOrigin, GetOriginalCellIdsName, GetOriginalPointIdsName, GetOutput
+export GetOutputAsDataSet, GetOutputDataObject, GetOutputInformation, GetOutputPointsPrecision, GetOutputPointsPrecisionMaxValue
+export GetOutputPointsPrecisionMinValue, GetOutputPort, GetOutputPortInformation, GetOutputString, GetOutputStringLength, GetParserErrorObserver
+export GetParticleCoordinatesByIndex, GetPassCellArrays, GetPassCellData, GetPassFieldArrays, GetPassLines, GetPassPointArrays, GetPassPointData
+export GetPassThroughCellIds, GetPassThroughPointIds, GetPassVerts, GetPedigreeIds, GetPiece, GetPieceInvariant, GetPoint, GetPoint1
+export GetPoint2, GetPointArrayName, GetPointArrayStatus, GetPointCells, GetPointGhostArray, GetPointGradient, GetPointLocator
+export GetPointMerging, GetPointer, GetPoints, GetPolyDataInput, GetPolyDataOutput, GetPolyhedronFaceLocations, GetPolyhedronFaces
+export GetPolys, GetPrecision, GetPrecisionMaxValue, GetPrecisionMinValue, GetPreservePolys, GetProcessAllArrays, GetProcessIds
 export GetProgress, GetProgressObserver, GetProgressScale, GetProgressShift, GetRange, GetRationalWeights, GetReadAllColorScalars
 export GetReadAllFields, GetReadAllNormals, GetReadAllScalars, GetReadAllTCoords, GetReadAllTensors, GetReadAllVariables
 export GetReadAllVectors, GetReadFromInputStream, GetReadFromInputString, GetReader, GetReaderErrorObserver, GetRectilinearGridOutput
@@ -94,53 +105,59 @@ export GetReferenceCount, GetRefinementRatio, GetReleaseDataFlag, GetReplaceInva
 export GetReplacementValueOptionMaxValue, GetReplacementValueOptionMinValue, GetResolution, GetResolutionMaxValue, GetResolutionMinValue
 export GetResultArrayType, GetResultNormals, GetResultTCoords, GetRotationScale, GetSampledMaxCellLength2, GetScalarArrayName
 export GetScalarArrayNames, GetScalarComponentAsDouble, GetScalarComponentAsFloat, GetScalarFieldCriticalIndex, GetScalarIndex
-export GetScalarIndexForExtent, GetScalarPointer, GetScalarPointerForExtent, GetScalarRange, GetScalarSize, GetScalarTree, GetScalarTypeMax
-export GetScalarTypeMin, GetScalarVariableName, GetScalarVariableNames, GetScalars, GetSelectedComponent, GetSelectedComponentMaxValue
-export GetSelectedComponentMinValue, GetSelectedCoordinateScalarComponent, GetSelectedCoordinateScalarComponents, GetSelectedScalarComponent
-export GetSelectedScalarComponents, GetSelector, GetSize, GetSnapToCellWithClosestPoint, GetSnappingRadius, GetSortBy, GetSortByAsString
-export GetSortByMaxValue, GetSortByMinValue, GetSource, GetSpacing, GetSpatialMatch, GetStartPosition, GetStaticSeeds, GetStrips
-export GetStructuredGridOutput, GetSurfaceStreamlines, GetTCoords, GetTangents, GetTensors, GetTerminalSpeed, GetThresholdFunction
-export GetTimeDataArray, GetTimeStep, GetTimeStepRange, GetTimeValue, GetTolerance, GetTotalNumberOfInputConnections, GetTransform
-export GetTuple, GetTuple1, GetTuple2, GetTuple3, GetTuple4, GetTuple6, GetTuple9, GetTuples, GetUnsignedTuple
-export GetUnsteadySolutionStartTimestep, GetUnstructuredGridInput, GetUnstructuredGridOutput, GetUpdateExtent, GetUpdateGhostLevel
-export GetUpdateNumberOfPieces, GetUpdatePiece, GetUpdateTime, GetUpperThreshold, GetUse3DVector, GetUseContinuousCellRange
-export GetUseLocalSeedSource, GetUseRegularRefinement, GetUseScalarTree, GetUseUnsteadyPattern, GetUseValueAsOffset, GetValidPoints, GetValue
+export GetScalarIndexForExtent, GetScalarPointer, GetScalarPointerForExtent, GetScalarRange, GetScalarSize, GetScalarTree, GetScalarType
+export GetScalarTypeAsString, GetScalarTypeMax, GetScalarTypeMin, GetScalarVariableName, GetScalarVariableNames, GetScalars
+export GetSelectedComponent, GetSelectedComponentMaxValue, GetSelectedComponentMinValue, GetSelectedCoordinateScalarComponent
+export GetSelectedCoordinateScalarComponents, GetSelectedScalarComponent, GetSelectedScalarComponents, GetSelector, GetSize, GetSnapToCellWithClosestPoint
+export GetSnappingRadius, GetSortBy, GetSortByAsString, GetSortByMaxValue, GetSortByMinValue, GetSource, GetSpacing, GetSpatialMatch
+export GetStartPosition, GetStaticSeeds, GetStorageType, GetStrips, GetStructuredGridOutput, GetSurfaceStreamlines, GetTCoords
+export GetTangents, GetTensors, GetTerminalSpeed, GetThresholdFunction, GetTimeDataArray, GetTimeStep, GetTimeStepRange
+export GetTimeValue, GetTolerance, GetToleranceIsAbsolute, GetToleranceMaxValue, GetToleranceMinValue
+export GetTotalNumberOfInputConnections, GetTransform, GetTraversalCellId, GetTraversalLocation, GetTuple, GetTuple1, GetTuple2, GetTuple3, GetTuple4
+export GetTuple6, GetTuple9, GetTupleIndex, GetTupleIndexForExtent, GetTuples, GetUnsignedTuple, GetUnsteadySolutionStartTimestep
+export GetUnstructuredGridInput, GetUnstructuredGridOutput, GetUpdateExtent, GetUpdateGhostLevel, GetUpdateNumberOfPieces, GetUpdatePiece
+export GetUpdateTime, GetUpperThreshold, GetUse3DVector, GetUseContinuousCellRange, GetUseLocalSeedSource, GetUseRegularRefinement
+export GetUseScalarTree, GetUseUnsteadyPattern, GetUseValueAsOffset, GetValidPoints, GetValue, GetValueIndex, GetValueIndexForExtent
 export GetValues, GetVariableType, GetVariantValue, GetVectorArrayName, GetVectorArrayNames, GetVectorVariableName
 export GetVectorVariableNames, GetVectors, GetVerts, GetVoidPointer, GetVoxelGradient, GetWholeSlices, GetWriteArrayMetaData, GetWriteExtent
 export GetWritePiece, GetWriteTimeValue, GetWriteToOutputString, GetXCoordinates, GetYCoordinates, GetZCoordinates
 export GlobalReleaseDataFlagOff, GlobalReleaseDataFlagOn, HasAComponentName, HasAnyBlankCells, HasAnyBlankPoints, HasAnyGhostBitSet
 export HasAnyGhostCells, HasAnyGhostPoints, HasExecutive, HasInformation, HasMetaData, HasObserver, HasStandardMemoryLayout
-export IMPLICIT_STRUCTURED_MODE, IgnoreFlowSolutionPointersOff, IgnoreFlowSolutionPointersOn, IgnoreMissingArraysOff, IgnoreMissingArraysOn
-export IgnorePipelineTimeOff, IgnorePipelineTimeOn, Initialize, InitializeFacesRepresentation, InitializeObjectBase, InsertComponent
-export InsertId, InsertNextCell, InsertNextId, InsertNextLinkedCell, InsertNextLinkedPoint, InsertNextPoint, InsertNextTuple
-export InsertNextTuple1, InsertNextTuple2, InsertNextTuple3, InsertNextTuple4, InsertNextTuple6, InsertNextTuple9, InsertPoint
-export InsertPoints, InsertTuple, InsertTuple1, InsertTuple2, InsertTuple3, InsertTuple4, InsertTuple6, InsertTuple9, InsertTuples
-export InsertTuplesStartingAt, InsertUniqueId, InsertVariantValue, InsideOutOff, InsideOutOn, InterpolateAllocate, InterpolateEdge
-export InterpolatePoint, InterpolateTime, InterpolateTuple, IntersectWith, IntersectWithFinitePlane, IntersectWithLine, InvertOff
-export InvertOn, InvokeEvent, IsA, IsArrayAnAttribute, IsCellBoundary, IsCellVisible, IsEdge, IsFilePolyData
-export IsFileRectilinearGrid, IsFileStructuredGrid, IsFileStructuredPoints, IsFileUnstructuredGrid, IsHomogeneous, IsId, IsIntegral
-export IsNumeric, IsPointUsedByCell, IsPointVisible, IsTriangle, LoadBndPatchOff, LoadBndPatchOn, LoadMeshOff, LoadMeshOn
-export LoadSurfacePatchOff, LoadSurfacePatchOn, LookupValue, Lower, Modified, ModifyRequest, NON_SPARSE_MODE, NeedToBuildCells
-export NewCellIterator, NewInstance, Next, NextIndex, NullData, ParticleCoordinatesByIndexOff, ParticleCoordinatesByIndexOn
-export PassCellArraysOff, PassCellArraysOn, PassCellDataOff, PassCellDataOn, PassData, PassFieldArraysOff, PassFieldArraysOn
-export PassPointArraysOff, PassPointArraysOn, PassPointDataOff, PassPointDataOn, PassThroughCellIdsOff, PassThroughCellIdsOn
-export PassThroughPointIdsOff, PassThroughPointIdsOn, PieceInvariantOff, PieceInvariantOn, PrepareForNewData, PrintParticleHistories
-export ProcessAllArraysOff, ProcessAllArraysOn, ProcessRequest, ProjectPoint, ProjectVector, PropagateUpdateExtent, Push
-export ReadAllColorScalarsOff, ReadAllColorScalarsOn, ReadAllFieldsOff, ReadAllFieldsOn, ReadAllNormalsOff, ReadAllNormalsOn
-export ReadAllScalarsOff, ReadAllScalarsOn, ReadAllTCoordsOff, ReadAllTCoordsOn, ReadAllTensorsOff, ReadAllTensorsOn, ReadAllVariablesOff
-export ReadAllVariablesOn, ReadAllVectorsOff, ReadAllVectorsOn, ReadFromInputStreamOff, ReadFromInputStreamOn, ReadFromInputStringOff
-export ReadFromInputStringOn, ReadMeshSimple, ReadMetaDataSimple, ReadOutputType, Register, Release, ReleaseData, ReleaseDataFlagOff
-export ReleaseDataFlagOn, RemoveAllInputConnections, RemoveAllInputs, RemoveAllObservers, RemoveAllSources, RemoveAllVariables
-export RemoveArray, RemoveBlock, RemoveCellDataArray, RemoveCellReference, RemoveCoordinateScalarVariables
-export RemoveCoordinateVectorVariables, RemoveDeletedCells, RemoveFirstTuple, RemoveGhostCells, RemoveInputConnection, RemoveLastTuple
-export RemoveNoPriorTemporalAccessInformationKey, RemoveObserver, RemoveObservers, RemovePointDataArray, RemoveReferenceToCell, RemoveScalarVariables
-export RemoveTuple, RemoveVectorVariables, ReplaceCell, ReplaceCellPoint, ReplaceInvalidValuesOff, ReplaceInvalidValuesOn
-export ReplaceLinkedCell, Reserve, ReserveTuples, ReserveValues, Reset, ResetInputArraySpecifications, Resize, ResizeCellList
-export ResultNormalsOff, ResultNormalsOn, ResultTCoordsOff, ResultTCoordsOn, ReverseCell, SINGLE_PROCESS_MODE, SPARSE_MODE
-export SetAbortExecute, SetAbortExecuteAndUpdateTime, SetAbortOutput, SetActiveAttribute, SetActiveGlobalIds
-export SetActiveHigherOrderDegrees, SetActiveNormals, SetActivePedigreeIds, SetActiveProcessIds, SetActiveRationalWeights, SetActiveTCoords
-export SetActiveTangents, SetActiveTensors, SetActiveVectors, SetAllScalars, SetAllowInterpolation, SetApplyTetrahedralize, SetArray
-export SetArrayComponent, SetArrayFreeFunction, SetAttribute, SetAttributeType, SetAttributeTypeToCellData, SetAttributeTypeToDefault
+export IMPLICIT_STRUCTURED_MODE, Identity, IgnoreFlowSolutionPointersOff, IgnoreFlowSolutionPointersOn, IgnoreMissingArraysOff
+export IgnoreMissingArraysOn, IgnorePipelineTimeOff, IgnorePipelineTimeOn, ImportLegacyFormat, InitTraversal, Initialize
+export InitializeFacesRepresentation, InitializeObjectBase, InsertCellPoint, InsertComponent, InsertId, InsertNextCell, InsertNextId
+export InsertNextLinkedCell, InsertNextLinkedPoint, InsertNextPoint, InsertNextTuple, InsertNextTuple1, InsertNextTuple2, InsertNextTuple3
+export InsertNextTuple4, InsertNextTuple6, InsertNextTuple9, InsertPoint, InsertPoints, InsertTuple, InsertTuple1, InsertTuple2
+export InsertTuple3, InsertTuple4, InsertTuple6, InsertTuple9, InsertTuples, InsertTuplesStartingAt, InsertUniqueId
+export InsertVariantValue, InsideOutOff, InsideOutOn, InterpolateAllocate, InterpolateEdge, InterpolatePoint, InterpolateTime
+export InterpolateTuple, IntersectWith, IntersectWithFinitePlane, IntersectWithLine, Invert, InvertOff, InvertOn, InvokeEvent, IsA
+export IsArrayAnAttribute, IsCellBoundary, IsCellVisible, IsEdge, IsFilePolyData, IsFileRectilinearGrid, IsFileStructuredGrid
+export IsFileStructuredPoints, IsFileUnstructuredGrid, IsHomogeneous, IsId, IsIdentity, IsIntegral, IsNumeric, IsPointUsedByCell
+export IsPointVisible, IsStorage32Bit, IsStorage64Bit, IsStorageFixedSize, IsStorageFixedSize32Bit, IsStorageFixedSize64Bit
+export IsStorageGeneric, IsStorageShareable, IsTriangle, IsValid, LoadBndPatchOff, LoadBndPatchOn, LoadMeshOff, LoadMeshOn
+export LoadSurfacePatchOff, LoadSurfacePatchOn, LookupValue, Lower, Modified, ModifyRequest, MultiplyPoint, NON_SPARSE_MODE
+export NeedToBuildCells, NewCellIterator, NewInstance, NewIterator, Next, NextIndex, NullData, OperateOnBounds, OperateOnPoint
+export ParticleCoordinatesByIndexOff, ParticleCoordinatesByIndexOn, PassCellArraysOff, PassCellArraysOn, PassCellDataOff, PassCellDataOn, PassData
+export PassFieldArraysOff, PassFieldArraysOn, PassLinesOff, PassLinesOn, PassPointArraysOff, PassPointArraysOn, PassPointDataOff
+export PassPointDataOn, PassThroughCellIdsOff, PassThroughCellIdsOn, PassThroughPointIdsOff, PassThroughPointIdsOn, PassVertsOff
+export PassVertsOn, PieceInvariantOff, PieceInvariantOn, PointMergingOff, PointMergingOn, PrepareForNewData, PreservePolysOff
+export PreservePolysOn, PrintParticleHistories, ProcessAllArraysOff, ProcessAllArraysOn, ProcessRequest, ProjectPoint, ProjectVector
+export PropagateUpdateExtent, Push, ReadAllColorScalarsOff, ReadAllColorScalarsOn, ReadAllFieldsOff, ReadAllFieldsOn, ReadAllNormalsOff
+export ReadAllNormalsOn, ReadAllScalarsOff, ReadAllScalarsOn, ReadAllTCoordsOff, ReadAllTCoordsOn, ReadAllTensorsOff, ReadAllTensorsOn
+export ReadAllVariablesOff, ReadAllVariablesOn, ReadAllVectorsOff, ReadAllVectorsOn, ReadFromInputStreamOff, ReadFromInputStreamOn
+export ReadFromInputStringOff, ReadFromInputStringOn, ReadMeshSimple, ReadMetaDataSimple, ReadOutputType, Register, Release, ReleaseData
+export ReleaseDataFlagOff, ReleaseDataFlagOn, ReleaseLocator, RemoveAllInputConnections, RemoveAllInputs, RemoveAllObservers
+export RemoveAllSources, RemoveAllVariables, RemoveArray, RemoveBlock, RemoveCellDataArray, RemoveCellReference
+export RemoveCoordinateScalarVariables, RemoveCoordinateVectorVariables, RemoveDeletedCells, RemoveFirstTuple, RemoveGhostCells, RemoveInputConnection
+export RemoveLastTuple, RemoveNoPriorTemporalAccessInformationKey, RemoveObserver, RemoveObservers, RemovePointDataArray
+export RemoveReferenceToCell, RemoveScalarVariables, RemoveTuple, RemoveVectorVariables, ReplaceCell, ReplaceCellAtId, ReplaceCellPoint
+export ReplaceCellPointAtId, ReplaceInvalidValuesOff, ReplaceInvalidValuesOn, ReplaceLinkedCell, Reserve, ReserveTuples, ReserveValues
+export Reset, ResetInputArraySpecifications, Resize, ResizeCellList, ResizeExact, ResultNormalsOff, ResultNormalsOn
+export ResultTCoordsOff, ResultTCoordsOn, ReverseCell, ReverseCellAtId, SINGLE_PROCESS_MODE, SPARSE_MODE, SetAbortExecute
+export SetAbortExecuteAndUpdateTime, SetAbortOutput, SetAbsoluteTolerance, SetActiveAttribute, SetActiveGlobalIds, SetActiveHigherOrderDegrees
+export SetActiveNormals, SetActivePedigreeIds, SetActiveProcessIds, SetActiveRationalWeights, SetActiveTCoords, SetActiveTangents
+export SetActiveTensors, SetActiveVectors, SetAllScalars, SetAllowInterpolation, SetApplyTetrahedralize, SetArray, SetArrayComponent
+export SetArrayFreeFunction, SetAttribute, SetAttributeType, SetAttributeTypeToCellData, SetAttributeTypeToDefault
 export SetAttributeTypeToEdgeData, SetAttributeTypeToPointData, SetAttributeTypeToRowData, SetAttributeTypeToVertexData, SetAxisAligned
 export SetAxisUpdateExtent, SetBaseArrayStatus, SetBatchSize, SetBinaryInputString, SetBlock, SetBlockSize, SetByteOrder
 export SetByteOrderToBigEndian, SetByteOrderToLittleEndian, SetCacheConnectivity, SetCacheMesh, SetCategoricalData, SetCellArrayStatus
@@ -149,13 +166,14 @@ export SetCellOrderAndRationalWeights, SetCells, SetColumnArrayStatus, SetCompon
 export SetComponentModeToUseSelected, SetComponentName, SetCompressionLevel, SetCompressorType, SetCompressorTypeToLZ4, SetCompressorTypeToLZMA
 export SetCompressorTypeToNone, SetCompressorTypeToZLib, SetComputeDivergence, SetComputeGradient, SetComputeGradients, SetComputeNormals
 export SetComputeQCriterion, SetComputeScalars, SetComputeTolerance, SetComputeVorticity, SetContainerAlgorithm, SetContourValues
-export SetContributingCellOption, SetCoordinateResults, SetCopyAttribute, SetCopyGlobalIds, SetCopyHigherOrderDegrees, SetCopyNormals
-export SetCopyPedigreeIds, SetCopyProcessIds, SetCopyRationalWeights, SetCopyScalars, SetCopyTCoords, SetCopyTangents, SetCopyTensors
-export SetCopyVectors, SetCreateEachSolutionAsBlock, SetData, SetDataLocation, SetDataMode, SetDataModeToAppended, SetDataModeToAscii
-export SetDataModeToBinary, SetDataType, SetDataTypeToBit, SetDataTypeToChar, SetDataTypeToDouble, SetDataTypeToFloat, SetDataTypeToInt
+export SetContributingCellOption, SetConvertLinesToPoints, SetConvertPolysToLines, SetConvertStripsToPolys, SetCoordinateResults
+export SetCopyAttribute, SetCopyGlobalIds, SetCopyHigherOrderDegrees, SetCopyNormals, SetCopyPedigreeIds, SetCopyProcessIds
+export SetCopyRationalWeights, SetCopyScalars, SetCopyTCoords, SetCopyTangents, SetCopyTensors, SetCopyVectors, SetCreateEachSolutionAsBlock
+export SetData, SetDataLocation, SetDataMode, SetDataModeToAppended, SetDataModeToAscii, SetDataModeToBinary, SetDataSet
+export SetDataType, SetDataTypeToBit, SetDataTypeToChar, SetDataTypeToDouble, SetDataTypeToFloat, SetDataTypeToInt
 export SetDataTypeToLong, SetDataTypeToShort, SetDataTypeToUnsignedChar, SetDataTypeToUnsignedInt, SetDataTypeToUnsignedLong
 export SetDataTypeToUnsignedShort, SetDebug, SetDelegation, SetDimensions, SetDirectionMatrix, SetDistributeBlocks, SetDoublePrecisionMesh
-export SetEditable, SetEnableParticleWriting, SetEncodeAppendedData, SetExecutive, SetExtent, SetFaceArrayStatus
+export SetEditable, SetElement, SetEnableParticleWriting, SetEncodeAppendedData, SetExecutive, SetExtent, SetFaceArrayStatus
 export SetFamilyArrayStatus, SetFastMode, SetFasterApproximation, SetFieldData, SetFileTypeToASCII, SetFileTypeToBinary, SetFlipFaceNormals
 export SetForceReinjectionEveryNSteps, SetForceSerialExecution, SetFunctionParserType, SetFunctionParserTypeToExprTkFunctionParser
 export SetFunctionParserTypeToFunctionParser, SetGenerateClipPointTypes, SetGenerateClipScalars, SetGenerateClippedOutput, SetGenerateCutScalars
@@ -170,69 +188,83 @@ export SetList, SetLoadBndPatch, SetLoadMesh, SetLoadSurfacePatch, SetLocator, S
 export SetMatchBoundariesIgnoringCellOrder, SetMaxDiscreteValues, SetMaximumError, SetMaximumIntegrationStep, SetMaximumNumberOfSteps
 export SetMaximumPropagation, SetMergeTolerance, SetMeshOverTime, SetMeshOverTimeToDifferent, SetMeshOverTimeToLinearTransformation
 export SetMeshOverTimeToSameTopology, SetMeshOverTimeToStatic, SetMinimumIntegrationStep, SetNoPriorTemporalAccessInformationKey
-export SetNonlinearSubdivisionLevel, SetNormal, SetNormals, SetNumberOfBlocks, SetNumberOfComponents, SetNumberOfContours, SetNumberOfIds
-export SetNumberOfPieces, SetNumberOfRefinementRatios, SetNumberOfTimeSteps, SetNumberOfTuples, SetNumberOfValues, SetObjectName
-export SetOffset, SetOrigin, SetOutput, SetOutputPointsPrecision, SetParserErrorObserver, SetParticleCoordinatesByIndex
-export SetPassCellArrays, SetPassCellData, SetPassFieldArrays, SetPassPointArrays, SetPassPointData, SetPassThroughCellIds
-export SetPassThroughPointIds, SetPedigreeIds, SetPieceInvariant, SetPoint, SetPoint1, SetPoint2, SetPointArrayStatus, SetPointLocator
-export SetPoints, SetPolyhedralCells, SetPolys, SetPrecision, SetProcessAllArrays, SetProcessIds, SetProgressObserver
-export SetProgressShiftScale, SetProgressText, SetRationalWeights, SetReadAllVariables, SetReadFromInputStream, SetReadFromInputString
-export SetReaderErrorObserver, SetReferenceCount, SetRefinementRatio, SetReleaseDataFlag, SetReplaceInvalidValues, SetReplacementValue
-export SetReplacementValueOption, SetResolution, SetResultArrayType, SetResultNormals, SetResultTCoords, SetRotationScale
-export SetScalarComponentFromDouble, SetScalarComponentFromFloat, SetScalarTree, SetScalars, SetSelectedComponent, SetSelector
-export SetSnapToCellWithClosestPoint, SetSnappingRadius, SetSortBy, SetSortByToSortByCell, SetSortByToSortByValue, SetSourceConnection, SetSourceData
-export SetSpacing, SetSpatialMatch, SetStartPosition, SetStaticSeeds, SetStrips, SetSurfaceStreamlines, SetTCoords, SetTangents
-export SetTensors, SetTerminalSpeed, SetThresholdFunction, SetTimeStep, SetTimeStepRange, SetTimeValue, SetTolerance, SetTransform
-export SetTuple, SetTuple1, SetTuple2, SetTuple3, SetTuple4, SetTuple6, SetTuple9, SetUnsignedTuple
+export SetNonlinearSubdivisionLevel, SetNormal, SetNormals, SetNumberOfBlocks, SetNumberOfCells, SetNumberOfComponents, SetNumberOfContours
+export SetNumberOfIds, SetNumberOfPieces, SetNumberOfRefinementRatios, SetNumberOfTimeSteps, SetNumberOfTuples, SetNumberOfValues
+export SetObjectName, SetOffset, SetOrigin, SetOutput, SetOutputPointsPrecision, SetParserErrorObserver
+export SetParticleCoordinatesByIndex, SetPassCellArrays, SetPassCellData, SetPassFieldArrays, SetPassLines, SetPassPointArrays, SetPassPointData
+export SetPassThroughCellIds, SetPassThroughPointIds, SetPassVerts, SetPedigreeIds, SetPieceInvariant, SetPoint, SetPoint1, SetPoint2
+export SetPointArrayStatus, SetPointLocator, SetPointMerging, SetPoints, SetPolyhedralCells, SetPolys, SetPrecision, SetPreservePolys
+export SetProcessAllArrays, SetProcessIds, SetProgressObserver, SetProgressShiftScale, SetProgressText, SetRationalWeights
+export SetReadAllVariables, SetReadFromInputStream, SetReadFromInputString, SetReaderErrorObserver, SetReferenceCount, SetRefinementRatio
+export SetReleaseDataFlag, SetReplaceInvalidValues, SetReplacementValue, SetReplacementValueOption, SetResolution, SetResultArrayType
+export SetResultNormals, SetResultTCoords, SetRotationScale, SetScalarComponentFromDouble, SetScalarComponentFromFloat, SetScalarTree
+export SetScalars, SetSelectedComponent, SetSelector, SetSnapToCellWithClosestPoint, SetSnappingRadius, SetSortBy
+export SetSortByToSortByCell, SetSortByToSortByValue, SetSourceConnection, SetSourceData, SetSpacing, SetSpatialMatch, SetStartPosition
+export SetStaticSeeds, SetStrips, SetSurfaceStreamlines, SetTCoords, SetTangents, SetTensors, SetTerminalSpeed, SetThresholdFunction
+export SetTimeStep, SetTimeStepRange, SetTimeValue, SetTolerance, SetToleranceIsAbsolute, SetTransform, SetTraversalCellId
+export SetTraversalLocation, SetTuple, SetTuple1, SetTuple2, SetTuple3, SetTuple4, SetTuple6, SetTuple9, SetUnsignedTuple
 export SetUnsteadySolutionStartTimestep, SetUpperThreshold, SetUse3DVector, SetUseContinuousCellRange, SetUseLocalSeedSource, SetUseRegularRefinement
 export SetUseScalarTree, SetUseUnsteadyPattern, SetUseValueAsOffset, SetValue, SetVariantValue, SetVectors, SetVerts, SetVoidArray
 export SetWholeSlices, SetWriteExtent, SetWritePiece, SetWriteTimeValue, SetWriteToOutputString, SetXCoordinates, SetYCoordinates
 export SetZCoordinates, SetupForCopy, SetupUpdateExtent, ShallowCopy, SnapToCellWithClosestPointOff, SnapToCellWithClosestPointOn, Sort
 export SpatialMatchOff, SpatialMatchOn, Squeeze, Start, Stop, StructuredExecute, SupportsGhostArray, SurfaceStreamlinesOff
-export SurfaceStreamlinesOn, ToAOSDataArray, TransformContinuousIndexToPhysicalPoint, TransformIndexToPhysicalPoint
-export TransformPhysicalNormalToContinuousIndex, TransformPhysicalPlaneToContinuousIndex, TransformPhysicalPointToContinuousIndex, UnBlankCell, UnBlankPoint
-export UnRegister, UniformGridExecute, UnstructuredGridExecute, Update, UpdateDataObject, UpdateExtent, UpdateExtentIsEmpty
-export UpdateInformation, UpdatePiece, UpdateProgress, UpdateTimeStep, UpdateWholeExtent, Upper, Use3DVectorOff, Use3DVectorOn
-export UseContinuousCellRangeOff, UseContinuousCellRangeOn, UseLocalSeedSourceOff, UseLocalSeedSourceOn, UseRegularRefinementOff
-export UseRegularRefinementOn, UseScalarTreeOff, UseScalarTreeOn, UseUnsteadyPatternOff, UseUnsteadyPatternOn, UseValueAsOffsetOff
-export UseValueAsOffsetOn, UsesGarbageCollector, WholeSlicesOff, WholeSlicesOn, WriteArrayMetaDataOff, WriteArrayMetaDataOn
-export WriteExtentOff, WriteExtentOn, WriteNextTime, WritePointer, WriteTimeValueOff, WriteTimeValueOn, WriteToOutputStringOff
-export WriteToOutputStringOn, WriteVoidPointer, vtkAbstractArray, vtkAbstractArray!CreateArray, vtkAbstractArray!DeleteMethod
+export SurfaceStreamlinesOn, ToAOSDataArray, ToleranceIsAbsoluteOff, ToleranceIsAbsoluteOn, TransformContinuousIndexToPhysicalPoint
+export TransformIndexToPhysicalPoint, TransformPhysicalNormalToContinuousIndex, TransformPhysicalPlaneToContinuousIndex
+export TransformPhysicalPointToContinuousIndex, Transpose, UnBlankCell, UnBlankPoint, UnRegister, UniformGridExecute, UnstructuredGridExecute, Update
+export UpdateCellCount, UpdateDataObject, UpdateExtent, UpdateExtentIsEmpty, UpdateInformation, UpdatePiece, UpdateProgress
+export UpdateTimeStep, UpdateWholeExtent, Upper, Use32BitStorage, Use3DVectorOff, Use3DVectorOn, Use64BitStorage
+export UseContinuousCellRangeOff, UseContinuousCellRangeOn, UseDefaultStorage, UseFixedSize32BitStorage, UseFixedSize64BitStorage
+export UseFixedSizeDefaultStorage, UseLocalSeedSourceOff, UseLocalSeedSourceOn, UseRegularRefinementOff, UseRegularRefinementOn, UseScalarTreeOff
+export UseScalarTreeOn, UseUnsteadyPatternOff, UseUnsteadyPatternOn, UseValueAsOffsetOff, UseValueAsOffsetOn, UsesGarbageCollector
+export WholeSlicesOff, WholeSlicesOn, WriteArrayMetaDataOff, WriteArrayMetaDataOn, WriteExtentOff, WriteExtentOn, WriteNextTime
+export WritePointer, WriteTimeValueOff, WriteTimeValueOn, WriteToOutputStringOff, WriteToOutputStringOn, WriteVoidPointer, Zero
+export vtkAOSDataArrayTemplate, vtkAbstractArray, vtkAbstractArray!CreateArray, vtkAbstractArray!DeleteMethod
 export vtkAbstractArray!GetArrayTypeAsString, vtkAbstractArray!GetDataTypeSize, vtkAbstractArray!GetNumberOfGenerationsFromBaseType
 export vtkAbstractArray!IsTypeOf, vtkAbstractArray!MAX_DISCRETE_VALUES, vtkAbstractArray!SafeDownCast
 export vtkAbstractArray!VTK_DATA_ARRAY_ALIGNED_FREE, vtkAbstractArray!VTK_DATA_ARRAY_DELETE, vtkAbstractArray!VTK_DATA_ARRAY_FREE
-export vtkAbstractArray!VTK_DATA_ARRAY_USER_DEFINED, vtkAbstractCellLinks, vtkAbstractCellLocator, vtkAbstractPointLocator, vtkAbstractTransform, vtkAlgorithm
-export vtkAlgorithm!DEFAULT_PRECISION, vtkAlgorithm!DOUBLE_PRECISION, vtkAlgorithm!DesiredOutputPrecision
+export vtkAbstractArray!VTK_DATA_ARRAY_USER_DEFINED, vtkAbstractCellArray, vtkAbstractCellArray!GetNumberOfGenerationsFromBaseType, vtkAbstractCellArray!IsTypeOf
+export vtkAbstractCellArray!SafeDownCast, vtkAbstractCellLinks, vtkAbstractCellLocator, vtkAbstractPointLocator, vtkAbstractTransform, vtkAffineArray
+export vtkAlgorithm, vtkAlgorithm!DEFAULT_PRECISION, vtkAlgorithm!DOUBLE_PRECISION, vtkAlgorithm!DesiredOutputPrecision
 export vtkAlgorithm!GetNumberOfGenerationsFromBaseType, vtkAlgorithm!IsTypeOf, vtkAlgorithm!New, vtkAlgorithm!SINGLE_PRECISION, vtkAlgorithm!SafeDownCast
 export vtkAlgorithm!SetDefaultExecutivePrototype, vtkAlgorithmOutput, vtkArrayCalculator, vtkArrayCalculator!ExprTkFunctionParser
 export vtkArrayCalculator!FunctionParser, vtkArrayCalculator!FunctionParserTypes, vtkArrayCalculator!GetNumberOfGenerationsFromBaseType
 export vtkArrayCalculator!IsTypeOf, vtkArrayCalculator!New, vtkArrayCalculator!NumberOfFunctionParserTypes, vtkArrayCalculator!SafeDownCast
 export vtkCGNSReader, vtkCGNSReader!CELL_DATA, vtkCGNSReader!DataArrayLocation, vtkCGNSReader!FACE_DATA
-export vtkCGNSReader!GetNumberOfGenerationsFromBaseType, vtkCGNSReader!IsTypeOf, vtkCGNSReader!New, vtkCGNSReader!SafeDownCast, vtkCell, vtkCellArray, vtkCellData
-export vtkCellData!ExtendedNew, vtkCellData!GetNumberOfGenerationsFromBaseType, vtkCellData!IsTypeOf, vtkCellData!New, vtkCellData!SafeDownCast
-export vtkCellDataToPointData, vtkCellDataToPointData!All, vtkCellDataToPointData!ContributingCellEnum, vtkCellDataToPointData!DataSetMax
-export vtkCellDataToPointData!GetNumberOfGenerationsFromBaseType, vtkCellDataToPointData!IsTypeOf, vtkCellDataToPointData!New, vtkCellDataToPointData!Patch
-export vtkCellDataToPointData!SafeDownCast, vtkCellIterator, vtkCellTypes, vtkCollection, vtkCommand, vtkCompositeDataIterator, vtkConstantArray
-export vtkContourFilter, vtkContourFilter!GetNumberOfGenerationsFromBaseType, vtkContourFilter!IsTypeOf, vtkContourFilter!New
-export vtkContourFilter!SafeDownCast, vtkCutter, vtkCutter!GetNumberOfGenerationsFromBaseType, vtkCutter!IsTypeOf, vtkCutter!New
-export vtkCutter!SafeDownCast, vtkDataArray, vtkDataArray!CreateDataArray, vtkDataArray!CudaDeviceMemory, vtkDataArray!FastDownCast
-export vtkDataArray!GetDataTypeMax, vtkDataArray!GetDataTypeMin, vtkDataArray!GetDataTypeRange, vtkDataArray!GetNumberOfGenerationsFromBaseType
-export vtkDataArray!HipDeviceMemory, vtkDataArray!HostMemory, vtkDataArray!IsTypeOf, vtkDataArray!MemorySpace, vtkDataArray!SafeDownCast
-export vtkDataArrayPrivate!AllValues, vtkDataArrayPrivate!FiniteValues, vtkDataObject, vtkDataObject!AttributeTypes, vtkDataObject!CELL
-export vtkDataObject!EDGE, vtkDataObject!FIELD, vtkDataObject!FIELD_ASSOCIATION_CELLS, vtkDataObject!FIELD_ASSOCIATION_EDGES
-export vtkDataObject!FIELD_ASSOCIATION_NONE, vtkDataObject!FIELD_ASSOCIATION_POINTS, vtkDataObject!FIELD_ASSOCIATION_POINTS_THEN_CELLS
-export vtkDataObject!FIELD_ASSOCIATION_ROWS, vtkDataObject!FIELD_ASSOCIATION_VERTICES, vtkDataObject!FIELD_OPERATION_MODIFIED
-export vtkDataObject!FIELD_OPERATION_PRESERVED, vtkDataObject!FIELD_OPERATION_REINTERPOLATED, vtkDataObject!FIELD_OPERATION_REMOVED
-export vtkDataObject!FieldAssociations, vtkDataObject!FieldOperations, vtkDataObject!GetActiveFieldInformation
-export vtkDataObject!GetAssociationTypeAsString, vtkDataObject!GetAssociationTypeFromString, vtkDataObject!GetAttributeTypeAsString, vtkDataObject!GetData
-export vtkDataObject!GetGlobalReleaseDataFlag, vtkDataObject!GetNamedFieldInformation, vtkDataObject!GetNumberOfGenerationsFromBaseType
-export vtkDataObject!IsTypeOf, vtkDataObject!NUMBER_OF_ASSOCIATIONS, vtkDataObject!NUMBER_OF_ATTRIBUTE_TYPES, vtkDataObject!New
-export vtkDataObject!POINT, vtkDataObject!POINT_THEN_CELL, vtkDataObject!ROW, vtkDataObject!RemoveNamedFieldInformation
-export vtkDataObject!SafeDownCast, vtkDataObject!SetActiveAttribute, vtkDataObject!SetActiveAttributeInfo, vtkDataObject!SetGlobalReleaseDataFlag
-export vtkDataObject!SetPointDataActiveScalarInfo, vtkDataObject!VERTEX, vtkDataObjectAlgorithm, vtkDataObjectAlgorithm!GetNumberOfGenerationsFromBaseType
-export vtkDataObjectAlgorithm!IsTypeOf, vtkDataObjectAlgorithm!New, vtkDataObjectAlgorithm!SafeDownCast, vtkDataReader, vtkDataReader!CELL_DATA
-export vtkDataReader!FIELD_DATA, vtkDataReader!FieldType, vtkDataReader!GetNumberOfGenerationsFromBaseType, vtkDataReader!IsTypeOf
-export vtkDataReader!New, vtkDataReader!POINT_DATA, vtkDataReader!SafeDownCast, vtkDataSet, vtkDataSet!CELL_DATA_FIELD
+export vtkCGNSReader!GetNumberOfGenerationsFromBaseType, vtkCGNSReader!IsTypeOf, vtkCGNSReader!New, vtkCGNSReader!SafeDownCast, vtkCartesianGrid
+export vtkCartesianGrid!GetData, vtkCartesianGrid!GetNumberOfGenerationsFromBaseType, vtkCartesianGrid!GetNumberOfScalarComponents
+export vtkCartesianGrid!GetScalarType, vtkCartesianGrid!HasNumberOfScalarComponents, vtkCartesianGrid!HasScalarType, vtkCartesianGrid!IsTypeOf
+export vtkCartesianGrid!SafeDownCast, vtkCartesianGrid!SetNumberOfScalarComponents, vtkCartesianGrid!SetScalarType, vtkCell, vtkCellArray
+export vtkCellArray!DispatchUtilities, vtkCellArray!FixedSizeInt32, vtkCellArray!FixedSizeInt64, vtkCellArray!Generic
+export vtkCellArray!GetDefaultStorageIs64Bit, vtkCellArray!GetNumberOfGenerationsFromBaseType, vtkCellArray!Int32, vtkCellArray!Int64, vtkCellArray!IsTypeOf
+export vtkCellArray!New, vtkCellArray!SafeDownCast, vtkCellArray!SetDefaultStorageIs64Bit, vtkCellArray!StorageTypes
+export vtkCellArray_detail!CellPointAtIdImpl, vtkCellArray_detail!GetCellAtIdImpl, vtkCellArray_detail!GetCellSizeImpl
+export vtkCellArray_detail!InsertCellPointImpl, vtkCellArray_detail!InsertNextCellImpl, vtkCellArray_detail!ResetImpl, vtkCellArray_detail!UpdateCellCountImpl
+export vtkCellData, vtkCellData!ExtendedNew, vtkCellData!GetNumberOfGenerationsFromBaseType, vtkCellData!IsTypeOf, vtkCellData!New
+export vtkCellData!SafeDownCast, vtkCellDataToPointData, vtkCellDataToPointData!All, vtkCellDataToPointData!ContributingCellEnum
+export vtkCellDataToPointData!DataSetMax, vtkCellDataToPointData!GetNumberOfGenerationsFromBaseType, vtkCellDataToPointData!IsTypeOf
+export vtkCellDataToPointData!New, vtkCellDataToPointData!Patch, vtkCellDataToPointData!SafeDownCast, vtkCellIterator, vtkCellTypes
+export vtkCleanPolyData, vtkCleanPolyData!GetNumberOfGenerationsFromBaseType, vtkCleanPolyData!IsTypeOf, vtkCleanPolyData!New
+export vtkCleanPolyData!SafeDownCast, vtkCollection, vtkCommand, vtkCompositeDataIterator, vtkCompositeDataSet, vtkCompositeDataSet!GetData
+export vtkCompositeDataSet!GetNumberOfGenerationsFromBaseType, vtkCompositeDataSet!IsTypeOf, vtkCompositeDataSet!SafeDownCast, vtkConstantArray, vtkContourFilter
+export vtkContourFilter!GetNumberOfGenerationsFromBaseType, vtkContourFilter!IsTypeOf, vtkContourFilter!New, vtkContourFilter!SafeDownCast, vtkCutter
+export vtkCutter!GetNumberOfGenerationsFromBaseType, vtkCutter!IsTypeOf, vtkCutter!New, vtkCutter!SafeDownCast, vtkDataArray, vtkDataArray!CreateDataArray
+export vtkDataArray!CudaDeviceMemory, vtkDataArray!FastDownCast, vtkDataArray!GetDataTypeMax, vtkDataArray!GetDataTypeMin
+export vtkDataArray!GetDataTypeRange, vtkDataArray!GetNumberOfGenerationsFromBaseType, vtkDataArray!HipDeviceMemory, vtkDataArray!HostMemory
+export vtkDataArray!IsTypeOf, vtkDataArray!MemorySpace, vtkDataArray!SafeDownCast, vtkDataArrayPrivate!AllValues
+export vtkDataArrayPrivate!FiniteValues, vtkDataObject, vtkDataObject!AttributeTypes, vtkDataObject!CELL, vtkDataObject!EDGE, vtkDataObject!FIELD
+export vtkDataObject!FIELD_ASSOCIATION_CELLS, vtkDataObject!FIELD_ASSOCIATION_EDGES, vtkDataObject!FIELD_ASSOCIATION_NONE
+export vtkDataObject!FIELD_ASSOCIATION_POINTS, vtkDataObject!FIELD_ASSOCIATION_POINTS_THEN_CELLS, vtkDataObject!FIELD_ASSOCIATION_ROWS
+export vtkDataObject!FIELD_ASSOCIATION_VERTICES, vtkDataObject!FIELD_OPERATION_MODIFIED, vtkDataObject!FIELD_OPERATION_PRESERVED
+export vtkDataObject!FIELD_OPERATION_REINTERPOLATED, vtkDataObject!FIELD_OPERATION_REMOVED, vtkDataObject!FieldAssociations, vtkDataObject!FieldOperations
+export vtkDataObject!GetActiveFieldInformation, vtkDataObject!GetAssociationTypeAsString, vtkDataObject!GetAssociationTypeFromString
+export vtkDataObject!GetAttributeTypeAsString, vtkDataObject!GetData, vtkDataObject!GetGlobalReleaseDataFlag, vtkDataObject!GetNamedFieldInformation
+export vtkDataObject!GetNumberOfGenerationsFromBaseType, vtkDataObject!IsTypeOf, vtkDataObject!NUMBER_OF_ASSOCIATIONS, vtkDataObject!NUMBER_OF_ATTRIBUTE_TYPES
+export vtkDataObject!New, vtkDataObject!POINT, vtkDataObject!POINT_THEN_CELL, vtkDataObject!ROW
+export vtkDataObject!RemoveNamedFieldInformation, vtkDataObject!SafeDownCast, vtkDataObject!SetActiveAttribute, vtkDataObject!SetActiveAttributeInfo
+export vtkDataObject!SetGlobalReleaseDataFlag, vtkDataObject!SetPointDataActiveScalarInfo, vtkDataObject!VERTEX, vtkDataObjectAlgorithm
+export vtkDataObjectAlgorithm!GetNumberOfGenerationsFromBaseType, vtkDataObjectAlgorithm!IsTypeOf, vtkDataObjectAlgorithm!New, vtkDataObjectAlgorithm!SafeDownCast, vtkDataReader
+export vtkDataReader!CELL_DATA, vtkDataReader!FIELD_DATA, vtkDataReader!FieldType, vtkDataReader!GetNumberOfGenerationsFromBaseType
+export vtkDataReader!IsTypeOf, vtkDataReader!New, vtkDataReader!POINT_DATA, vtkDataReader!SafeDownCast, vtkDataSet, vtkDataSet!CELL_DATA_FIELD
 export vtkDataSet!DATA_OBJECT_FIELD, vtkDataSet!FieldDataType, vtkDataSet!GetData, vtkDataSet!GetNumberOfGenerationsFromBaseType
 export vtkDataSet!IsTypeOf, vtkDataSet!POINT_DATA_FIELD, vtkDataSet!SafeDownCast, vtkDataSetAlgorithm
 export vtkDataSetAlgorithm!GetNumberOfGenerationsFromBaseType, vtkDataSetAlgorithm!IsTypeOf, vtkDataSetAlgorithm!New, vtkDataSetAlgorithm!SafeDownCast, vtkDataSetAttributes
@@ -283,23 +315,26 @@ export vtkGradientFilter!DataTypeMin, vtkGradientFilter!GetNumberOfGenerationsFr
 export vtkGradientFilter!New, vtkGradientFilter!Patch, vtkGradientFilter!ReplacementValueEnum, vtkGradientFilter!SafeDownCast
 export vtkGradientFilter!Zero, vtkIdList, vtkIdList!DeleteMethod, vtkIdList!GetNumberOfGenerationsFromBaseType, vtkIdList!IsTypeOf
 export vtkIdList!New, vtkIdList!SafeDownCast, vtkIdList!VTK_DATA_ARRAY_ALIGNED_FREE, vtkIdList!VTK_DATA_ARRAY_DELETE
-export vtkIdList!VTK_DATA_ARRAY_FREE, vtkIdList!VTK_DATA_ARRAY_USER_DEFINED, vtkIdTypeArray, vtkImageData, vtkImageData!ComputeIndexToPhysicalMatrix
-export vtkImageData!ComputePhysicalToIndexMatrix, vtkImageData!ExtendedNew, vtkImageData!GetData, vtkImageData!GetNumberOfGenerationsFromBaseType
-export vtkImageData!IsTypeOf, vtkImageData!New, vtkImageData!SafeDownCast, vtkImageData!TransformContinuousIndexToPhysicalPoint
-export vtkImplicitFunction, vtkImplicitFunction!GetNumberOfGenerationsFromBaseType, vtkImplicitFunction!IsTypeOf
+export vtkIdList!VTK_DATA_ARRAY_FREE, vtkIdList!VTK_DATA_ARRAY_USER_DEFINED, vtkIdTypeArray, vtkIdTypeArray!ExtendedNew, vtkIdTypeArray!FastDownCast
+export vtkIdTypeArray!GetNumberOfGenerationsFromBaseType, vtkIdTypeArray!IsTypeOf, vtkIdTypeArray!New, vtkIdTypeArray!SafeDownCast, vtkImageData
+export vtkImageData!ComputeIndexToPhysicalMatrix, vtkImageData!ComputePhysicalToIndexMatrix, vtkImageData!ExtendedNew, vtkImageData!GetData
+export vtkImageData!GetNumberOfGenerationsFromBaseType, vtkImageData!IsTypeOf, vtkImageData!New, vtkImageData!SafeDownCast
+export vtkImageData!TransformContinuousIndexToPhysicalPoint, vtkImplicitFunction, vtkImplicitFunction!GetNumberOfGenerationsFromBaseType, vtkImplicitFunction!IsTypeOf
 export vtkImplicitFunction!SafeDownCast, vtkIncrementalPointLocator, vtkInformation, vtkInformationVector, vtkInitialValueProblemSolver, vtkIntArray
 export vtkIntArray!ExtendedNew, vtkIntArray!FastDownCast, vtkIntArray!GetNumberOfGenerationsFromBaseType, vtkIntArray!IsTypeOf, vtkIntArray!New
 export vtkIntArray!SafeDownCast, vtkIntervalInformation, vtkIntervalInformation!ConvertToLength, vtkLineSource
-export vtkLineSource!GetNumberOfGenerationsFromBaseType, vtkLineSource!IsTypeOf, vtkLineSource!New, vtkLineSource!SafeDownCast, vtkMultiBlockDataSet
-export vtkMultiBlockDataSet!GetData, vtkMultiBlockDataSet!GetNumberOfGenerationsFromBaseType, vtkMultiBlockDataSet!IsTypeOf
-export vtkMultiBlockDataSet!New, vtkMultiBlockDataSet!SafeDownCast, vtkMultiBlockDataSetAlgorithm
-export vtkMultiBlockDataSetAlgorithm!GetNumberOfGenerationsFromBaseType, vtkMultiBlockDataSetAlgorithm!IsTypeOf, vtkMultiBlockDataSetAlgorithm!New
-export vtkMultiBlockDataSetAlgorithm!SafeDownCast, vtkObject, vtkObject!BreakOnError, vtkObject!GetGlobalWarningDisplay
-export vtkObject!GetNumberOfGenerationsFromBaseType, vtkObject!GlobalWarningDisplayOff, vtkObject!GlobalWarningDisplayOn, vtkObject!IsTypeOf, vtkObject!New
-export vtkObject!SafeDownCast, vtkObject!SetGlobalWarningDisplay, vtkObjectBase, vtkObjectBase!GetNumberOfGenerationsFromBaseType
-export vtkObjectBase!GetUsingMemkind, vtkObjectBase!IsTypeOf, vtkObjectBase!New, vtkObjectBase!SetMemkindDirectory, vtkObjectBase!vtkMemkindRAII
-export vtkParticleTracer, vtkParticleTracer!GetNumberOfGenerationsFromBaseType, vtkParticleTracer!IsTypeOf, vtkParticleTracer!New
-export vtkParticleTracer!SafeDownCast, vtkParticleTracerBase, vtkParticleTracerBase!DIFFERENT
+export vtkLineSource!GetNumberOfGenerationsFromBaseType, vtkLineSource!IsTypeOf, vtkLineSource!New, vtkLineSource!SafeDownCast, vtkMatrix3x3, vtkMatrix3x3!Adjoint
+export vtkMatrix3x3!DeepCopy, vtkMatrix3x3!Determinant, vtkMatrix3x3!GetNumberOfGenerationsFromBaseType, vtkMatrix3x3!Identity
+export vtkMatrix3x3!Invert, vtkMatrix3x3!IsTypeOf, vtkMatrix3x3!Multiply3x3, vtkMatrix3x3!MultiplyPoint, vtkMatrix3x3!New
+export vtkMatrix3x3!SafeDownCast, vtkMatrix3x3!Transpose, vtkMatrix3x3!Zero, vtkMultiBlockDataSet, vtkMultiBlockDataSet!GetData
+export vtkMultiBlockDataSet!GetNumberOfGenerationsFromBaseType, vtkMultiBlockDataSet!IsTypeOf, vtkMultiBlockDataSet!New, vtkMultiBlockDataSet!SafeDownCast
+export vtkMultiBlockDataSetAlgorithm, vtkMultiBlockDataSetAlgorithm!GetNumberOfGenerationsFromBaseType, vtkMultiBlockDataSetAlgorithm!IsTypeOf
+export vtkMultiBlockDataSetAlgorithm!New, vtkMultiBlockDataSetAlgorithm!SafeDownCast, vtkObject, vtkObject!BreakOnError
+export vtkObject!GetGlobalWarningDisplay, vtkObject!GetNumberOfGenerationsFromBaseType, vtkObject!GlobalWarningDisplayOff
+export vtkObject!GlobalWarningDisplayOn, vtkObject!IsTypeOf, vtkObject!New, vtkObject!SafeDownCast, vtkObject!SetGlobalWarningDisplay, vtkObjectBase
+export vtkObjectBase!GetNumberOfGenerationsFromBaseType, vtkObjectBase!GetUsingMemkind, vtkObjectBase!IsTypeOf, vtkObjectBase!New, vtkObjectBase!SetMemkindDirectory
+export vtkObjectBase!vtkMemkindRAII, vtkParticleTracer, vtkParticleTracer!GetNumberOfGenerationsFromBaseType, vtkParticleTracer!IsTypeOf
+export vtkParticleTracer!New, vtkParticleTracer!SafeDownCast, vtkParticleTracerBase, vtkParticleTracerBase!DIFFERENT
 export vtkParticleTracerBase!GetNumberOfGenerationsFromBaseType, vtkParticleTracerBase!INTERPOLATOR_WITH_CELL_LOCATOR
 export vtkParticleTracerBase!INTERPOLATOR_WITH_DATASET_POINT_LOCATOR, vtkParticleTracerBase!IsTypeOf, vtkParticleTracerBase!LINEAR_TRANSFORMATION
 export vtkParticleTracerBase!MeshOverTimeTypes, vtkParticleTracerBase!NONE, vtkParticleTracerBase!RUNGE_KUTTA2, vtkParticleTracerBase!RUNGE_KUTTA4
@@ -341,8 +376,11 @@ export vtkTableBasedClipDataSet!EdgePoint, vtkTableBasedClipDataSet!GetNumberOfG
 export vtkTableBasedClipDataSet!InputPoint, vtkTableBasedClipDataSet!IsTypeOf, vtkTableBasedClipDataSet!New, vtkTableBasedClipDataSet!PointTypes
 export vtkTableBasedClipDataSet!SafeDownCast, vtkThreshold, vtkThreshold!GetNumberOfGenerationsFromBaseType, vtkThreshold!IsTypeOf, vtkThreshold!New
 export vtkThreshold!SafeDownCast, vtkThreshold!THRESHOLD_BETWEEN, vtkThreshold!THRESHOLD_LOWER, vtkThreshold!THRESHOLD_UPPER
-export vtkThreshold!ThresholdType, vtkUnsignedCharArray, vtkUnstructuredGrid, vtkUnstructuredGrid!ConvertFaceStreamPointIds
-export vtkUnstructuredGrid!DecomposeAPolyhedronCell, vtkUnstructuredGrid!ExtendedNew, vtkUnstructuredGrid!GetData
+export vtkThreshold!ThresholdType, vtkTriangleFilter, vtkTriangleFilter!GetNumberOfGenerationsFromBaseType, vtkTriangleFilter!IsTypeOf
+export vtkTriangleFilter!New, vtkTriangleFilter!SafeDownCast, vtkTypeInt32Array, vtkTypeInt64Array, vtkUnsignedCharArray
+export vtkUnsignedCharArray!ExtendedNew, vtkUnsignedCharArray!FastDownCast, vtkUnsignedCharArray!GetNumberOfGenerationsFromBaseType
+export vtkUnsignedCharArray!IsTypeOf, vtkUnsignedCharArray!New, vtkUnsignedCharArray!SafeDownCast, vtkUnstructuredGrid
+export vtkUnstructuredGrid!ConvertFaceStreamPointIds, vtkUnstructuredGrid!DecomposeAPolyhedronCell, vtkUnstructuredGrid!ExtendedNew, vtkUnstructuredGrid!GetData
 export vtkUnstructuredGrid!GetNumberOfGenerationsFromBaseType, vtkUnstructuredGrid!IsTypeOf, vtkUnstructuredGrid!New, vtkUnstructuredGrid!SafeDownCast
 export vtkUnstructuredGridAlgorithm, vtkUnstructuredGridAlgorithm!GetNumberOfGenerationsFromBaseType, vtkUnstructuredGridAlgorithm!IsTypeOf
 export vtkUnstructuredGridAlgorithm!New, vtkUnstructuredGridAlgorithm!SafeDownCast, vtkUnstructuredGridBase, vtkUnstructuredGridBase!GetData
