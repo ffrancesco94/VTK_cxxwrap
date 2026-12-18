@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.21)
-project(VTKJuliaWrap LANGUAGES CXX)
+# Enable C as well as CXX: VTK_jll's config pulls in FindHDF5/MPI find modules
+# that try_compile C sources, which fails if the project only enables CXX.
+project(VTKJuliaWrap LANGUAGES C CXX)
 
 find_package(JlCxx REQUIRED)
 find_package(VTK 9.7 REQUIRED COMPONENTS
